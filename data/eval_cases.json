@@ -1,0 +1,47 @@
+[
+  {
+    "id": "case_001",
+    "query": "我想投 AI Agent 开发工程师，应该强调什么项目？",
+    "relevant_doc_ids": ["doc_agentic_rag", "doc_job_matching", "doc_mcp_tools"],
+    "expected_tags": ["agent", "rag", "workflow"],
+    "job_id": "job_001",
+    "baseline_minutes": 18,
+    "agent_minutes": 2.7
+  },
+  {
+    "id": "case_002",
+    "query": "企业为什么在意 Agent 可观测性和失败恢复？",
+    "relevant_doc_ids": ["doc_observability", "doc_approval_gate", "doc_mcp_tools"],
+    "expected_tags": ["observability", "approval", "reliability"],
+    "job_id": "job_002",
+    "baseline_minutes": 22,
+    "agent_minutes": 3.1
+  },
+  {
+    "id": "case_003",
+    "query": "RAG 问答项目简历里应该写哪些指标？",
+    "relevant_doc_ids": ["doc_agentic_rag", "doc_observability"],
+    "expected_tags": ["rag", "retrieval", "evaluation"],
+    "job_id": "job_003",
+    "baseline_minutes": 16,
+    "agent_minutes": 2.4
+  },
+  {
+    "id": "case_004",
+    "query": "MCP Tools 全栈岗位需要什么作品集？",
+    "relevant_doc_ids": ["doc_mcp_tools", "doc_observability", "doc_approval_gate"],
+    "expected_tags": ["mcp", "tool_calling", "fullstack"],
+    "job_id": "job_004",
+    "baseline_minutes": 20,
+    "agent_minutes": 3.0
+  },
+  {
+    "id": "case_005",
+    "query": "AI 搜索算法工程师怎么证明和 Agent 相关？",
+    "relevant_doc_ids": ["doc_job_matching", "doc_agentic_rag"],
+    "expected_tags": ["search", "retrieval", "rerank"],
+    "job_id": "job_005",
+    "baseline_minutes": 24,
+    "agent_minutes": 3.6
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "dataset": "5 个岗位 + 5 条知识库 + 5 条评测 Case",
+  "answer_accuracy_tag_f1": 0.7548,
+  "top_k_recall": 0.8,
+  "p95_latency_ms": 0.17,
+  "manual_time_saved": 0.852,
+  "manual_time_saved_percent": 85.2,
+  "baseline_minutes_total": 100,
+  "agent_minutes_total": 14.8
+}

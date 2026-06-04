@@ -1,0 +1,62 @@
+[
+  {
+    "id": "job_001",
+    "title": "AI Agent 开发工程师",
+    "company": "某企业服务 AI 公司",
+    "city": "杭州",
+    "salary_k": [20, 40],
+    "description": "负责 ChatBI Agent 的设计、开发、测试与优化，构建高效、智能、可交互的数据分析与洞察工具；设计和实现任务编排、规划、工具调用、RAG 检索增强、Prompt 优化等核心底层能力。",
+    "requirements": ["Python", "RAG", "Prompt Engineering", "Workflow", "Tool Calling", "LangChain"],
+    "must_have": ["Python", "RAG", "Workflow"],
+    "nice_to_have": ["LangGraph", "Text2SQL", "可观测性"],
+    "ground_truth_tags": ["agent", "rag", "workflow", "tool_calling", "chatbi"]
+  },
+  {
+    "id": "job_002",
+    "title": "AI Agent 工程师（偏工程落地）",
+    "company": "某医疗科技公司",
+    "city": "广州",
+    "salary_k": [15, 30],
+    "description": "把 LLM 从聪明但不稳定的演示变成能长期运行、失败恢复、审计回溯、被真实业务依赖的工程系统。负责 Agent 工作流、工具集成、日志追踪、异常恢复和审批机制。",
+    "requirements": ["Python", "Agent Workflow", "Observability", "失败恢复", "审计"],
+    "must_have": ["Python", "Workflow", "异常处理"],
+    "nice_to_have": ["OpenTelemetry", "MCP", "审批流"],
+    "ground_truth_tags": ["agent", "workflow", "observability", "approval", "reliability"]
+  },
+  {
+    "id": "job_003",
+    "title": "大模型应用开发工程师",
+    "company": "某 SaaS 公司",
+    "city": "上海",
+    "salary_k": [25, 35],
+    "description": "负责基于 RAG 架构的智能问答、知识检索和多轮对话系统后端开发，负责文档解析、文本切分、向量化、召回、重排、答案生成和评测体系建设。",
+    "requirements": ["RAG", "向量检索", "Rerank", "FastAPI", "Python", "评测"],
+    "must_have": ["Python", "RAG", "评测"],
+    "nice_to_have": ["Milvus", "pgvector", "Rerank"],
+    "ground_truth_tags": ["rag", "retrieval", "evaluation", "backend"]
+  },
+  {
+    "id": "job_004",
+    "title": "AI Agent / MCP Tools 全栈工程师",
+    "company": "某效率工具创业公司",
+    "city": "深圳",
+    "salary_k": [14, 25],
+    "description": "负责 AI Agent 平台全栈开发，包括前端界面和后端服务；实现 AI 模型与平台无缝集成；设计高可扩展系统架构；开发 MCP Tools 与外部系统连接器。",
+    "requirements": ["Python", "JavaScript", "MCP", "Tool Calling", "全栈", "系统设计"],
+    "must_have": ["Python", "Tool Calling", "系统设计"],
+    "nice_to_have": ["MCP", "React", "FastAPI"],
+    "ground_truth_tags": ["agent", "mcp", "tool_calling", "fullstack"]
+  },
+  {
+    "id": "job_005",
+    "title": "AI 搜索算法工程师",
+    "company": "某招聘平台",
+    "city": "北京",
+    "salary_k": [30, 60],
+    "description": "负责招聘平台搜索相关性算法研发，包括查询理解、意图识别、语义匹配、向量召回、重排模型和多目标排序，加入 AI Agent 项目团队打造新一代智能招聘搜索体验。",
+    "requirements": ["搜索算法", "语义匹配", "向量召回", "Rerank", "LLM", "Python"],
+    "must_have": ["Python", "语义匹配", "向量召回"],
+    "nice_to_have": ["推荐系统", "多目标排序", "Agent"],
+    "ground_truth_tags": ["search", "retrieval", "rerank", "agent"]
+  }
+]

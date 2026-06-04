@@ -1,0 +1,57 @@
+{
+  "candidate_name": "待补充姓名",
+  "target_roles": [
+    "AI Agent 工程师",
+    "大模型应用开发工程师",
+    "LLM 应用后端工程师"
+  ],
+  "skills": [
+    "Python",
+    "DrissionPage",
+    "Tkinter",
+    "浏览器自动化",
+    "规则引擎",
+    "岗位信息抽取",
+    "异常处理",
+    "GUI",
+    "CLI",
+    "Prompt Engineering",
+    "RAG",
+    "Tool Calling",
+    "Workflow"
+  ],
+  "projects": [
+    {
+      "name": "BOSS 直聘智能投递与岗位筛选工具",
+      "summary": "基于 Python 和 DrissionPage 开发自动化求职工具，支持岗位搜索、岗位卡片解析、薪资/经验/学历/公司规模过滤、随机延迟、验证码检测、弹窗处理、GUI 配置和实时统计。",
+      "evidence": [
+        "实现 JobFilter 规则模块，支持薪资区间、经验、学历、公司规模和黑名单关键词筛选",
+        "实现浏览器登录态自动化，支持岗位卡片扫描、沟通按钮识别、招呼语发送和翻页",
+        "使用 Tkinter 开发 GUI，支持搜索参数、筛选条件、状态日志和成功率统计"
+      ],
+      "tags": [
+        "automation",
+        "workflow",
+        "python",
+        "gui",
+        "job_matching"
+      ]
+    }
+  ],
+  "career_constraints": {
+    "preferred_city": [
+      "北京",
+      "上海",
+      "杭州",
+      "深圳",
+      "远程"
+    ],
+    "min_salary_k": 15,
+    "avoid_keywords": [
+      "纯销售",
+      "培训招生",
+      "无底薪",
+      "外包驻场"
+    ]
+  }
+}

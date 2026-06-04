@@ -1,0 +1,27 @@
+[
+  {
+    "id": "doc_agentic_rag",
+    "title": "Agentic RAG 项目说明",
+    "text": "Agentic RAG 是企业 AI Agent 的高频落地方向，通常包含文档解析、检索增强、工具调用、任务规划、答案生成、引用溯源和评测闭环。简历中应突出 Top-K 召回、答案准确率、延迟和成本优化。"
+  },
+  {
+    "id": "doc_mcp_tools",
+    "title": "MCP 与工具调用",
+    "text": "MCP 和 Tool Calling 体现 Agent 接入外部系统的能力。优秀项目应展示工具注册、参数校验、权限控制、调用日志、失败重试和人类审批机制。"
+  },
+  {
+    "id": "doc_observability",
+    "title": "Agent 可观测性",
+    "text": "生产级 Agent 需要可观测性，包括每一步的 trace、输入输出、检索结果、工具调用、耗时、失败原因和审批状态。可观测性是企业从 demo 走向生产的关键。"
+  },
+  {
+    "id": "doc_job_matching",
+    "title": "招聘匹配 Agent",
+    "text": "招聘匹配 Agent 适合展示语义匹配、JD 解析、简历证据抽取、风险过滤、个性化开场白生成和投递决策。它能把候选人已有项目与目标岗位要求连接起来。"
+  },
+  {
+    "id": "doc_approval_gate",
+    "title": "人类审批门",
+    "text": "对会产生外部影响的 Agent 行动，推荐加入审批门。Agent 负责准备材料和建议，人类确认后再发送或执行，这能提升安全性、合规性和信任度。"
+  }
+]
